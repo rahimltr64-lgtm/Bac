@@ -1,0 +1,6 @@
+{
+  "name": "مراجعة الرياضيات - BAC",
+  "description": "تطبيق شامل لمراجعة رياضيات البكالوريا في الجزائر لجميع الشعب: ملخصات، قوانين، اختبارات تفاعلية ومساعد ذكي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
